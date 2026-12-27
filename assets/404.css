@@ -1,0 +1,39 @@
+/* 404 頁面：沿用 site.css 的設計變數與元件，只補這一頁需要的版面 */
+.nf {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding-block: var(--space-xl) var(--space-2xl);
+  background: radial-gradient(ellipse 60% 70% at 78% 30%, var(--glow-sun), transparent 70%), linear-gradient(to bottom, var(--color-paper), var(--color-paper-2));
+}
+.nf__grid {
+  display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 13fr);
+  column-gap: var(--space-xl); align-items: center;
+  min-height: calc(100svh - var(--chrome-h) - var(--space-3xl));
+}
+.nf__code {
+  margin: 0 0 var(--space-sm); font: 500 clamp(5.5rem, 13vw, 10.5rem)/0.9 var(--font-display);
+  letter-spacing: var(--tracking-display); font-variant-numeric: tabular-nums;
+}
+.nf__code .shine { display: inline-block; padding-right: 0.04em; }
+.nf h1 { max-width: none; font-size: clamp(1.75rem, 2.4vw + 0.75rem, 2.9rem); }
+.nf h1 .kicker { margin-bottom: var(--space-md); }
+.nf .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
+.nf__help {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-lg);
+  margin-top: var(--space-xl); color: var(--color-ink-2); font-size: var(--text-sm);
+}
+.nf__help a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: var(--color-accent-deep); }
+.nf__help a:hover { color: var(--color-ink); }
+.nf__help a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-inner); }
+.nf__more { padding-block: var(--section-gap-s); }
+.nf__others ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 60rem) {
+  .nf { padding-block: var(--space-xl) var(--space-2xl); }
+  .nf__grid { grid-template-columns: minmax(0, 1fr); min-height: 0; row-gap: var(--space-lg); }
+  .nf__scan { margin-top: var(--space-xl); }
+  .nf__others ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .nf__others ul { grid-template-columns: minmax(0, 1fr); }
+  .nf .actions .btn { flex: 1 1 100%; }
+}
+:root:lang(ja) .nf h1, :root:lang(ko) .nf h1 { font-size: clamp(1.6rem, 1.8vw + 0.8rem, 2.5rem); }

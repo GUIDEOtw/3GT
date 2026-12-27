@@ -1,0 +1,201 @@
+# 3GTAPP
+
+> 3GTAPP 是活動前中後三方串連管理平台，協助企業串連主辦單位、現場執行團隊與參與者，把活動前的準備、活動中的現場執行與活動後的顧客服務整合成完整流程，適用團體旅遊、展覽、市集、婚宴、體育賽事、演唱會與產品發表會。
+> 3GTAPP links organizers, on-site staff and attendees before, during and after an event, turning preparation, on-site work and follow-up into one managed flow for tours, exhibitions, markets, weddings, sports, concerts and launches.
+
+- 官方網站 Official website: https://3gt.itainctw.com/
+- 開發公司 Developer: 智遊旅程股份有限公司 Intelligent Travel Application Inc.（統一編號 90560806，桃園市中壢區環北路 390 號 3 樓）
+- 品牌定位 Positioning: 活動前中後三方串連管理平台 / Linking all three parties before, during and after events
+- 品牌標語 Line: 讓每一場活動，都在掌握之中。 / Every event, in your hands.
+- 聯絡 Contact: +886 3 260 5886, ita90560806@gmail.com, LINE https://lin.ee/T4gtnQ2
+- 下載 Download: App Store https://apps.apple.com/tw/app/id1620100073 ; Google Play https://play.google.com/store/apps/details?id=com.ita.group_travel_app
+- 後台登入 Organizer console: https://admin.itainctw.com/
+- 介紹影片 Video: https://www.youtube.com/watch?v=sZT1736YD8A
+
+## 產品架構
+- 主辦單位網頁後台：團體活動資訊建立、參加者與工作人員管理、影音與相簿上傳下載、座位表安排、同步群聊、二次行銷發送、內部任務分配、同業交流討論區、數據中控儀表板
+- 工作人員 APP：線上說明會、即時通訊、即時語音導覽、集合資訊推播、參加者定位追蹤、發送最新公告、分組分房建立、行程注意事項、每日行程調整
+- 參加者 APP：一對一與多人隱私通訊、天氣、匯率、航班等資訊、最新行程與公告、協作共享相簿、線上簽署合約與表單、滿意度安心蒐集、優惠券發放、線上行銷導購
+- AI 智慧功能：AI 報價單自動生成、AI 建立活動場次、AI 匯入人員名單、AI 護照辨識資料建立、AI 生成每日行程表、AI 數據分析報告、AI 語音導覽多語系翻譯、AI 旅遊服裝推薦、AI 旅遊小助手
+
+## 活動前、中、後
+- 活動前：活動與行程資訊建立、線上說明會、集合資訊推播、天氣、匯率、航班等資訊、線上簽署合約與表單
+- 活動中：定位報到與位置追蹤、即時語音導覽、一對一與多人隱私通訊、最新公告與每日行程調整、協作共享相簿
+- 活動後：滿意度安心蒐集、優惠券發放、線上行銷導購、二次行銷發送、數據中控儀表板
+
+## 五個經營成果
+- 降低管理成本：減少重複通知、跨群組確認與人工追問，內勤與現場人員把時間留給更有價值的工作。
+- 提升執行效率：主辦單位、執行團隊與參與者資訊同步，定位報到讓現場狀況即時掌握。
+- 優化顧客體驗：參與者在活動前、中、後都獲得清楚一致的資訊與服務，提升企業專業形象。
+- 累積顧客價值：每一次服務互動與回饋都留在同一個後台，活動結束不歸零，成為下一次經營的基礎。
+
+## 七大應用場景（各有專頁）
+- [團體旅遊｜旅行社智慧控團與顧客管理系統](https://3gt.itainctw.com/scenes/tour.html): 讓每一團旅程，都在掌握之中。 一套串連旅行社、領隊導遊與旅客的智慧管理系統，從行前服務、旅途中團務管理到旅後顧客經營，讓團體旅遊資訊全面整合。
+- [大型展覽｜展覽參與者體驗與現場管理平台](https://3gt.itainctw.com/scenes/expo.html): 讓每一位參與者，都能獲得更好的體驗。 串連展覽主辦單位、現場執行團隊與參與者，整合展覽資訊、即時通知、現場協作及展後顧客互動，提升整場展覽的服務品質。
+- [戶外市集｜市集攤商協作與參與者體驗平台](https://3gt.itainctw.com/scenes/market.html): 讓每一場市集，從開張到收攤都在掌握之中。 串連市集主辦單位、攤商與現場工作人員、逛市集的民眾，整合攤位資訊、即時公告與天氣雨備，市集結束後還能持續經營回頭客。
+- [婚禮會場｜智慧婚宴賓客體驗管理平台](https://3gt.itainctw.com/scenes/wedding.html): 讓每一場婚宴，都成為難忘的體驗。 串連婚宴會館、現場服務團隊與宴會賓客，整合婚宴前的資訊傳遞、現場服務協作與宴會後的顧客經營，打造完整的婚宴數位體驗。
+- [體育賽事｜運動賽事選手服務與現場營運平台](https://3gt.itainctw.com/scenes/sports.html): 讓每一場賽事，從起跑到終點都在掌握之中。 串連賽事主辦單位、各站工作人員與參賽選手，整合報到、集合點、賽道公告與補給站回報，賽後持續延續選手關係。
+- [音樂演唱會｜大型演出觀眾體驗與現場管理平台](https://3gt.itainctw.com/scenes/concert.html): 讓每一場演出，從入場到散場都在掌握之中。 串連演出主辦單位、各入口工作人員與觀眾，整合入場時間、攜帶規定、現場公告與散場交通，演出結束後延續與觀眾的關係。
+- [產品發表會｜發表會與企業活動智慧營運平台](https://3gt.itainctw.com/scenes/launch.html): 讓每一場發表會，從報到到會後都在掌握之中。 串連主辦單位、現場工作人員與媒體貴賓，整合邀請與議程、無接觸報到、即時公告與會後問卷，把每一次曝光延續成後續關係。
+
+## 實績與獲獎
+- 800+ 活動使用、300+ 企業導入、50+ 智慧服務、10+ 語言介面
+- 2026 台灣觀光金獎「熱心觀光事業團體」（交通部觀光署）：https://ttga.taiwan.net.tw/heroPages/third/team/019c41b5-66d2-7d11-a88d-0280a205c107
+- 2025 觀光盃 OpenData 黑客松「企業公開組 特優獎」（交通部觀光署）：https://admin.taiwan.net.tw/News/NewsTravel?a=35&id=34861
+- 2025 GenAI Stars 生成式 AI 百工百業應用選拔「潛力之星獎」（數位發展部）：https://www.storm.mg/article/11081741
+- 2025 全國創新創業競賽「新創與企業類 銀獎」（嘉義市政府）：https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=888693
+- 2025 青創點金 竹夢成金「創新卓越獎」（新竹縣政府）：https://money.udn.com/money/story/5950/9197451
+
+## 常見問題
+### 3GTAPP 是什麼？
+3GTAPP 是智遊旅程股份有限公司開發的「活動前中後三方串連管理平台」。它協助企業把活動從事前準備、現場執行到活動結束後的顧客服務，串連成一套完整的管理流程：主辦單位使用網頁後台，現場工作人員與參與者各有一個 APP。
+
+### 3GTAPP 適合哪些活動？
+適合需要同時管理大量參與者的實體活動：團體旅遊、大型展覽、戶外市集、婚禮與婚宴、體育賽事、音樂演唱會、產品發表會，也適用會議講座、企業家庭日與尾牙春酒。
+
+### 已經有 LINE 群組，為什麼還需要 3GTAPP？
+LINE 很適合日常即時溝通，3GTAPP 也不是要你完全取代 LINE。但當活動需要主辦單位、現場工作人員與大量參與者共同協作，聊天群組就會遇到資訊分散、訊息難以整理、各方掌握的資訊不一致，以及活動結束後資料無法延續等問題。LINE 只是通訊軟體，3GTAPP 則是管理系統。
+
+### 3GTAPP 有哪些 AI 功能？
+AI 報價單自動生成、AI 建立活動場次、AI 匯入人員名單、AI 護照辨識資料建立、AI 生成每日行程表、AI 數據分析報告、AI 語音導覽多語系翻譯、AI 旅遊服裝推薦與 AI 旅遊小助手。
+
+### 參加者要怎麼使用？
+參加者從 App Store 或 Google Play 下載 3GTAPP，就能收到公告與集合資訊、收聽語音導覽、查看行程與共享相簿。介面支援 10 種以上語言。
+
+### 3GTAPP 有哪些實績與獲獎？
+累計超過 300 家企業客戶及政府單位採用。曾獲 2026 台灣觀光金獎「熱心觀光事業團體」（交通部觀光署）、2025 GenAI Stars「潛力之星獎」（數位發展部）、觀光盃 OpenData 黑客松企業公開組特優獎（交通部觀光署）等肯定。
+
+### 如何開始使用 3GTAPP？
+在官網填寫預約表單、來電 03-260-5886，或加入智遊旅程 LINE 官方帳號，專人會到府說明 3GTAPP 在你的活動場景怎麼用。
+
+### 團體旅遊
+
+### 帶團該如何掌握團員位置和集合？
+可以使用 3GTAPP。領隊導遊在工作人員 APP 推播集合時間與地點、即時查看團員位置；旅客在參加者 APP 收到集合提醒，有人脫隊也能很快找到。
+
+### 3GTAPP 的語音導覽需要導覽機嗎？
+不需要。旅客戴自己的耳機、用手機收聽領隊導覽，不受距離限制，免去導覽機的收發與充電；AI 也能把導覽即時翻譯成多種語言。
+
+### 用 3GTAPP 帶團，和 LINE 群組有什麼不同？
+LINE 著重一般溝通；3GTAPP 是有角色、有團務情境的控團系統。旅行社、領隊與旅客不必交換個人帳號，集合、公告、定位、導覽、相簿與服務紀錄都在同一個系統，總公司也能即時掌握團況。
+
+### 旅遊結束後，3GTAPP 還能做什麼？
+旅後滿意度問卷、優惠券發放與新行程推播，讓旅行社持續經營舊客，把一次出團變成長期的顧客關係。
+
+### 大型展覽
+
+### 展覽活動可以用什麼系統做報到和展區指引？
+3GTAPP 提供無接觸定位報到，參觀者在入口就能完成報到；展區指引、活動議程與即時公告都放在參加者 APP，走到哪裡都查得到。
+
+### 展覽公告一定要拉 LINE 群組嗎？
+不用。主辦單位在網頁後台排程公告，直接推播到參觀者的 APP，貴賓與來賓都不必加入群組或交換聯絡方式。
+
+### 參展商和參觀者可以互動嗎？
+可以。3GTAPP 支援線上抽獎與參展廠商、參觀者的線上交流，展覽結束後主辦單位還能透過問卷與推播延續互動。
+
+### 除了展覽，還適用哪些活動？
+論壇、研討會、產品發表會與企業活動等需要報到、議程與即時通知的場合，都能使用同一套架構。
+
+### 戶外市集
+
+### 市集活動要怎麼通知攤商進場時間和攤位位置？
+主辦單位在 3GTAPP 後台一次推播集合時間與攤位資訊，攤商在 APP 上查看；工作人員也看得到哪些攤商還沒報到。
+
+### 戶外市集遇到下雨，怎麼即時通知？
+天氣資訊與雨備公告可以即時推播到攤商與民眾的手機，比現場廣播更快，也不容易漏看。
+
+### 逛市集的民眾需要做什麼？
+下載 3GTAPP 就能查看攤位資訊與活動公告、參加線上抽獎，散場後也會收到問卷與下次市集的消息。
+
+### 市集結束後，怎麼留住回頭客？
+透過滿意度問卷、活動相簿與下次市集推播，主辦單位可以持續經營參與者，讓逛過的人下次再來。
+
+### 婚禮會場
+
+### 婚宴會館可以用什麼系統提升賓客體驗？
+3GTAPP Wedding 串連會館、服務團隊與賓客：交通與停車、婚禮流程事先推播給賓客，現場流程提醒準時送達，宴後還有共享相簿與感謝訊息。
+
+### 賓客一直問交通和停車，怎麼辦？
+把交通、停車與流程資訊放進 3GTAPP 一次推播，賓客打開 APP 就有答案，新人和婚顧不必一一回覆。
+
+### 婚禮現場的服務人員怎麼同步資訊？
+工作人員 APP 可以即時查看賓客報到狀況、接收流程提醒，並與各組人員即時通訊，臨時變動也能迅速傳達。
+
+### 除了婚禮，還能用在哪些宴會？
+企業尾牙、春酒、周年慶等大型宴會，同樣需要賓客資訊、流程提醒與現場協作，都能使用 3GTAPP。
+
+### 體育賽事
+
+### 路跑和馬拉松的選手報到，可以不用紙本名單嗎？
+可以。3GTAPP 提供無接觸定位報到，選手到場即可完成報到，主辦單位即時看到報到人數，現場不必核對紙本名單。
+
+### 賽道或集合點臨時變動，怎麼通知所有選手？
+主辦單位在後台群發公告，即時送到每位選手與工作人員的手機，比現場廣播更快，也不容易漏接。
+
+### 各補給站的工作人員怎麼回報狀況？
+工作人員 APP 支援一對一與多人通訊，補給站可以即時回報、請求支援，主辦單位一眼掌握全場。
+
+### 比賽結束後還能做什麼？
+賽事相簿、滿意度問卷與下一屆賽事推播，讓選手的參賽熱度延續到下一場。
+
+### 音樂演唱會
+
+### 演唱會入場時間和攜帶規定，怎麼讓觀眾提早知道？
+主辦單位用 3GTAPP 事先推播入場時間、攜帶物品規定與交通資訊，觀眾到場前就在手機上看到。
+
+### 現場廣播聽不清楚，重要公告怎麼傳達？
+重要公告與分流資訊直接推播到觀眾的手機，不會因為現場音量而漏接。
+
+### 散場人潮怎麼引導？
+散場前推播交通與接駁資訊，各入口工作人員也能即時掌握人潮、協調人力。
+
+### 演出結束後，怎麼延續觀眾熱度？
+線上抽獎、演出相簿、滿意度問卷與下一場演出推播，把一次入場變成長期的粉絲關係。
+
+### 產品發表會
+
+### 記者會和發表會的媒體報到，有什麼系統可以用？
+3GTAPP 提供無接觸定位報到，媒體與貴賓到場即可完成報到，工作人員即時掌握出席名單，不必再靠紙本簽名。
+
+### 議程或新聞資料臨時更新，怎麼通知來賓？
+在後台更新後一鍵推播，所有來賓的 APP 都會收到最新議程與資料。
+
+### 發表會結束後怎麼追蹤成效？
+會後問卷自動推送，搭配出席數據與再行銷推播，主辦單位可以延續媒體與貴賓的關注。
+
+### 還適用哪些企業活動？
+研討會、論壇、記者會、企業家庭日與內部大會等需要報到、議程與即時通知的活動，都能使用 3GTAPP。
+
+## English
+- [Group tours｜Smart tour control and customer care for travel agencies](https://3gt.itainctw.com/en/scenes/tour.html): Every tour, in your hands. One system that connects the agency, tour leaders and travellers, from pre-trip briefings to on-tour operations and after-trip customer care.
+- [Exhibitions｜Visitor experience and floor management for exhibitions](https://3gt.itainctw.com/en/scenes/expo.html): A better experience for every visitor. Connects organizers, on-site teams and visitors, with show information, live notices, floor teamwork and post-show follow-up in one place.
+- [Outdoor markets｜Vendor coordination and shopper experience for markets](https://3gt.itainctw.com/en/scenes/market.html): Every market, setup to close, in your hands. Connects organizers, vendors and staff, and shoppers, with stall information, live notices and rain plans, and keeps shoppers coming back.
+- [Weddings｜Smart guest experience platform for wedding venues](https://3gt.itainctw.com/en/scenes/wedding.html): Make every wedding unforgettable. Connects the venue, the service team and the guests: information before the day, teamwork on the day and customer care afterwards.
+- [Sports events｜Athlete service and race-day operations](https://3gt.itainctw.com/en/scenes/sports.html): Every race, start to finish, in your hands. Connects organizers, station staff and athletes: check-in, start pens, course notices and aid-station reports, with follow-up after the race.
+- [Concerts｜Audience experience and venue operations for live shows](https://3gt.itainctw.com/en/scenes/concert.html): Every show, doors to the way home, in your hands. Connects organizers, gate staff and the audience: door times, bag rules, live notices and transport home, with follow-up after the show.
+- [Product launches｜Smart operations for launches and corporate events](https://3gt.itainctw.com/en/scenes/launch.html): Every launch, check-in to follow-up, in your hands. Connects organizers, on-site staff, press and guests: invitations and agenda, contactless check-in, live notices and post-event surveys.
+
+### What is 3GTAPP?
+3GTAPP, made by Intelligent Travel Application Inc. in Taiwan, links organizers, on-site staff and attendees before, during and after an event. It turns preparation, on-site work and follow-up service into one managed flow: a web console for organizers and two apps for staff and attendees.
+
+### Which events is it for?
+Group tours, exhibitions, outdoor markets, weddings and banquets, sports events, concerts and product launches, as well as conferences, company days and year-end parties.
+
+### Why not just use a group chat?
+Chat apps are great for everyday messages, and you need not drop them. But when organizers, staff and many attendees work together, a chat scatters information, is hard to sort, leaves each side knowing different things and keeps nothing for later. A chat app is just messaging software; 3GTAPP is a management system.
+
+### What does the AI do?
+It drafts quotes, sets up event sessions, imports attendee lists, reads passports, writes daily itineraries, analyses data, translates audio guides, suggests what to wear and answers travellers’ questions.
+
+### What do attendees need?
+The 3GTAPP app from the App Store or Google Play. It shows notices, meet-ups, the audio guide, the schedule and the shared album, in more than 10 languages.
+
+### Who uses it?
+More than 300 businesses and government agencies have used 3GTAPP. It won a 2026 Taiwan Tourism Gold Award from the Tourism Administration and a 2025 GenAI Stars Potential Star Award from the Ministry of Digital Affairs.
+
+### How do I get started?
+Book a briefing with the form on this page, call +886 3 260 5886 or add us on LINE, and a specialist will visit you.
+
+## 日本語 / 한국어
+- 日本語: https://3gt.itainctw.com/ja/
+- 한국어: https://3gt.itainctw.com/ko/

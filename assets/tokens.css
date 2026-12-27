@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.17 27); --color-success: oklch(52% 0.1 158);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(99% 0.008 90); --color-paper-2: oklch(97% 0.03 92); --color-paper-3: oklch(94.5% 0.045 92);
+  --color-ink: oklch(25% 0.025 262); --color-ink-2: oklch(38% 0.022 262); --color-muted: oklch(49% 0.018 262);
+  --color-rule: oklch(89% 0.02 90); --color-rule-2: oklch(82% 0.03 88); --color-light: oklch(100% 0 0); --color-shade: oklch(25% 0.025 262);
+  --color-heading: oklch(58% 0.125 76);
+  --color-accent: oklch(86% 0.16 92); --color-accent-ink: oklch(25% 0.05 80); --color-accent-hi: oklch(89% 0.15 94);
+  --color-accent-deep: oklch(58% 0.125 76); --color-accent-soft: oklch(95.5% 0.05 94); --color-focus: oklch(55% 0.13 76);
+  --color-accent-2: oklch(52% 0.1 158);
+  --color-well: oklch(96% 0.045 94); --color-card: oklch(100% 0 0);
+  --color-grey-soft: oklch(94.5% 0.004 262); --color-grey-line: oklch(87% 0.006 262);
+  /* round 6: the brand shimmer (logo colours, each dark enough to read on cream), the AI network and the banner's details */
+  --shine-1: oklch(50% 0.2 0); --shine-2: oklch(48% 0.13 150); --shine-3: oklch(47% 0.15 250); --shine-4: oklch(52% 0.16 45); --shine-5: oklch(52% 0.13 70);
+  --shine-glint: oklch(100% 0 0 / 0.7); --scan-light: oklch(100% 0 0 / 0.55); --mask-solid: #000;
+  --net-dot: oklch(58% 0.125 76 / 0.22); --net-line: oklch(58% 0.125 76 / 0.22); --net-node: oklch(58% 0.125 76 / 0.5); --net-pulse: oklch(62% 0.15 78); --net-hub: oklch(62% 0.15 78 / 0.6);
+  --wl-thread: oklch(72% 0.14 82); --wl-ring: oklch(80% 0.15 88); --wl-star: oklch(78% 0.16 84);
+  --wl-red-1: oklch(62% 0.25 27); --wl-red-2: oklch(71% 0.22 14);
+  --wl-green-1: oklch(66% 0.22 145); --wl-green-2: oklch(79% 0.22 135);
+  --wl-blue-1: oklch(59% 0.22 260); --wl-blue-2: oklch(72% 0.16 236);
+  --wl-yellow-1: oklch(80% 0.18 78); --wl-yellow-2: oklch(88% 0.18 95); --wl-yellow-edge: oklch(70% 0.16 70);
+  --dev-body: oklch(21% 0.01 260); --dev-body-hi: oklch(31% 0.012 260); --dev-edge: oklch(45% 0.01 260); --dev-shadow: oklch(25% 0.025 262 / 0.3);
+  --dev-glare: oklch(100% 0 0 / 0.17); --dev-metal-1: oklch(90% 0.004 260); --dev-metal-2: oklch(68% 0.008 260); --dev-white: oklch(100% 0 0);
+  --dev-bg: oklch(97.5% 0.008 90); --dev-side: oklch(25% 0.03 262); --dev-side-ink: oklch(80% 0.012 262); --dev-blue-soft: oklch(59% 0.22 260 / 0.14);
+  --font-poster: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+  --point-0: oklch(88% 0.02 85); --point-1: oklch(80% 0.025 250); --point-2: oklch(68% 0.035 252); --point-3: oklch(56% 0.04 255); --point-4: oklch(44% 0.045 258); --point-5: oklch(33% 0.045 262);
+  --point-hot-0: oklch(80% 0.14 88); --point-hot-1: oklch(74% 0.16 82); --point-hot-2: oklch(68% 0.16 74);
+  --glass: oklch(100% 0 0 / 0.8); --glass-blur: 18px;
+  --glass-bar: oklch(99% 0.008 90 / 0.86); --shadow-well: 0 1px 2px oklch(40% 0.03 80 / 0.08), 0 24px 48px -28px oklch(40% 0.05 80 / 0.35); --color-clear: oklch(99% 0.008 90 / 0);
+  --chrome-h: 76px;
+  --color-gold-text: oklch(50% 0.11 72); --color-veil: oklch(99% 0.008 90 / 0.85); --color-veil-strong: oklch(99% 0.008 90 / 0.92); --color-veil-mid: oklch(99% 0.008 90 / 0.8); --color-veil-clear: oklch(99% 0.008 90 / 0);
+  --shadow-call: 0 12px 24px -16px oklch(40% 0.05 80 / 0.5); --ring-light: 0 0 0 3px oklch(100% 0 0 / 0.8);
+  --shadow-fab: 0 14px 30px -12px oklch(40% 0.08 80 / 0.6); --shadow-panel: 0 30px 70px -20px oklch(30% 0.05 80 / 0.45);
+  --shadow-btn: 0 1px 0 oklch(70% 0.12 85 / 0.5), 0 10px 24px -14px oklch(60% 0.14 80 / 0.7);
+  --glow-sun: oklch(96% 0.06 94);
+  --brand-facebook: oklch(57% 0.2 260); --brand-line: oklch(58% 0.17 150); --brand-youtube: oklch(62.8% 0.258 29.2);
+  --glass-hi: inset 0 1px 0 oklch(100% 0 0 / 0.9), inset 0 0 0 1px oklch(85% 0.03 88 / 0.6);
+  --shadow-card: 0 1px 2px oklch(40% 0.03 80 / 0.06), 0 30px 60px -30px oklch(40% 0.05 80 / 0.38);
+  --font-cjk: system-ui; --font-display: "Wix Madefor Display", var(--font-cjk), ui-sans-serif, system-ui, sans-serif; --font-body: "Wix Madefor Text", var(--font-cjk), ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 18px; --radius-inner: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --tracking-display: -0.022em; --display-weight: 500; --leading-display: 1.04; --leading-body: 1.55;
+}
+/* per-language faces: Latin glyphs from Wix Madefor, CJK from Noto Sans in the page's script */
+:root:lang(zh) { --font-cjk: "Noto Sans TC"; --tracking-display: 0; --leading-display: 1.2; --leading-body: 1.75; }
+:root:lang(ja) { --font-cjk: "Noto Sans JP"; --tracking-display: 0; --leading-display: 1.22; --leading-body: 1.8; }
+:root:lang(ko) { --font-cjk: "Noto Sans KR"; --tracking-display: -0.012em; --leading-display: 1.2; --leading-body: 1.7; }
