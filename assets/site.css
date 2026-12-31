@@ -824,3 +824,15 @@ html:not(.js) .video iframe { display: none; }
 .stats__val { white-space: nowrap; }
 .js .stats__val:not(.is-live) { visibility: hidden; animation: stats-late 0s 2s forwards; }
 @keyframes stats-late { to { visibility: visible; } }
+
+/* 手機版：頁尾底部分三行 */
+@media (max-width: 40rem) {
+  .foot__tax { display: block; margin-top: var(--space-2xs); }
+}
+/* 手機版（含橫向）：AI 客服開啟時滿版全螢幕 */
+@media (max-width: 40rem), (max-height: 31.25rem) and (pointer: coarse) {
+  .chat__panel { position: fixed; inset: 0; width: auto; height: 100vh; height: 100dvh; border-radius: 0; transform-origin: 50% 100%; }
+  .chat[data-open] .chat__fab { display: none; }
+  .chat__head { padding-top: max(var(--space-sm), env(safe-area-inset-top)); }
+  html:has(.chat[data-open]) { overflow: hidden; }
+}

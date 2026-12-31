@@ -199,3 +199,13 @@ Book a briefing with the form on this page, call +886 3 260 5886 or add us on LI
 ## 日本語 / 한국어
 - 日本語: https://3gt.itainctw.com/ja/
 - 한국어: https://3gt.itainctw.com/ko/
+
+## Legal / 法律文件
+- [服務條款與隱私權保護](https://3gt.itainctw.com/termsOfServiceAndPrivacyPolicy.html): 繁體中文
+- [消費者權益與取消政策](https://3gt.itainctw.com/terms.html): 繁體中文
+- [Terms of Service & Privacy Protection](https://3gt.itainctw.com/en/termsOfServiceAndPrivacyPolicy.html): English
+- [Consumer Rights & Cancellation Policy](https://3gt.itainctw.com/en/terms.html): English
+- [利用規約とプライバシー保護](https://3gt.itainctw.com/ja/termsOfServiceAndPrivacyPolicy.html): 日本語
+- [消費者の権利とキャンセルポリシー](https://3gt.itainctw.com/ja/terms.html): 日本語
+- [이용약관 및 개인정보 보호](https://3gt.itainctw.com/ko/termsOfServiceAndPrivacyPolicy.html): 한국어
+- [소비자 권리 및 취소 정책](https://3gt.itainctw.com/ko/terms.html): 한국어
